@@ -6,18 +6,6 @@ X-WR-CALNAME:Sports
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-SUMMARY:North Dakota Denver
-DTSTART:20261205T020000Z
-DTEND:20261205T043000Z
-DTSTAMP:20261205T020000Z
-UID:espn-401904872@sports-calendar
-DESCRIPTION:NCAA Hockey\nMagness Arena\, Denver\nTV: Midco Sports Net\, Al
- titude Sports\, NCHCHockey.com
-LOCATION:Magness Arena\, Denver
-TRANSP:TRANSPARENT
-X-MATCHED-RULES:Denver Pioneers home
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Chelsea Liverpool
 DTSTART:20261205T123000Z
 DTEND:20261205T143000Z
@@ -81,7 +69,8 @@ DTSTART:20261212T150000Z
 DTEND:20261212T170000Z
 DTSTAMP:20261212T150000Z
 UID:espn-401878743@sports-calendar
-DESCRIPTION:English Premier League\nAnfield\, Liverpool
+DESCRIPTION:English Premier League\nAnfield\, Liverpool\nTV: USA Net\, Tel
+ e
 LOCATION:Anfield\, Liverpool
 TRANSP:TRANSPARENT
 X-MATCHED-RULES:Liverpool
@@ -92,7 +81,8 @@ DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 DTSTAMP:20261212T173000Z
 UID:espn-401878742@sports-calendar
-DESCRIPTION:English Premier League\nEtihad Stadium\, Manchester
+DESCRIPTION:English Premier League\nEtihad Stadium\, Manchester\nTV: NBC\,
+  Tele
 LOCATION:Etihad Stadium\, Manchester
 TRANSP:TRANSPARENT
 X-MATCHED-RULES:Premier League big four
@@ -104,7 +94,7 @@ DTEND:20261213T223000Z
 DTSTAMP:20261213T203000Z
 UID:espn-401930977@sports-calendar
 DESCRIPTION:International Friendly · Friendly\nChase Stadium\, Fort Laude
- rdale\, Florida\nTV: TNT\, HBO Max\, Tele\, Universo\, Peacock
+ rdale\, Florida\nTV: TNT
 LOCATION:Chase Stadium\, Fort Lauderdale\, Florida
 TRANSP:TRANSPARENT
 X-MATCHED-RULES:USMNT
